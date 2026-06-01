@@ -1,0 +1,122 @@
+[
+    {
+        "id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "given_name": "Kamile",
+        "family_name": "Vaicekauskaite",
+        "gender": 2,
+        "birth_date": "2003-06-10T12:00:00.000Z",
+        "death_date": null,
+        "notes": "Kamile Note",
+        "photo_path": ""
+    },
+    {
+        "id": "29b0aaa1-ab52-4545-9be2-dec18b6d87c4",
+        "given_name": "Alfonas",
+        "family_name": "Vaicekauskas",
+        "gender": 1,
+        "birth_date": "1939-02-08T12:00:00.000Z",
+        "death_date": "2023-09-09T12:00:00.000Z",
+        "notes": "",
+        "photo_path": ""
+    },
+    {
+        "id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "given_name": "Dainius",
+        "family_name": "Vaicekauskas",
+        "gender": 1,
+        "birth_date": "1975-03-01T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": ""
+    },
+    {
+        "id": "058592d8-5ac9-4406-b40f-795f239308ee",
+        "given_name": "Deividas",
+        "family_name": "Vaicekauskas",
+        "gender": 1,
+        "birth_date": "2001-02-03T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": ""
+    },
+    {
+        "id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "given_name": "Gytis",
+        "family_name": "Vaicekauskas",
+        "gender": 1,
+        "birth_date": "1995-03-20T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": "/api/trees/99fd711f-b74c-40a2-8b84-52ebda55c05a/attachments/34902620-07e4-4e48-9e15-d704d5ab95bd/file"
+    },
+    {
+        "id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "given_name": "Lukas",
+        "family_name": "Vaicekauskas",
+        "gender": 1,
+        "birth_date": "2003-06-10T12:00:00.000Z",
+        "death_date": null,
+        "notes": "Lukis",
+        "photo_path": ""
+    },
+    {
+        "id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "given_name": "Saulius ",
+        "family_name": "Vaicekauskas",
+        "gender": 1,
+        "birth_date": "1967-02-16T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": ""
+    },
+    {
+        "id": "c75b5c46-6a65-4220-a125-bf3a8000869b",
+        "given_name": "Bronislava",
+        "family_name": "Vaicekauskiene",
+        "gender": 2,
+        "birth_date": "1938-05-11T12:00:00.000Z",
+        "death_date": "2022-01-20T12:00:00.000Z",
+        "notes": "",
+        "photo_path": ""
+    },
+    {
+        "id": "db3e7856-6793-453a-8566-801823881aa1",
+        "given_name": "Digna",
+        "family_name": "Vaicekauskiene",
+        "gender": 2,
+        "birth_date": "1999-05-13T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": "/api/trees/99fd711f-b74c-40a2-8b84-52ebda55c05a/attachments/8cd63b70-3caf-443e-9358-f80d9c594f6a/file"
+    },
+    {
+        "id": "ab7ce3d4-d474-4f1e-8204-5bb6b361f3ea",
+        "given_name": "Inga",
+        "family_name": "Vaicekauskiene",
+        "gender": 2,
+        "birth_date": "1973-10-11T12:00:00.000Z",
+        "death_date": null,
+        "notes": "Inga notes",
+        "photo_path": ""
+    },
+    {
+        "id": "f1d81696-7f61-47e8-b979-fb99dc9ead14",
+        "given_name": "Jolanta",
+        "family_name": "Vaicekauskiene",
+        "gender": 2,
+        "birth_date": "1977-07-20T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": ""
+    },
+    {
+        "id": "31aea806-fda2-460f-9e20-662df981a6ab",
+        "given_name": "Smiltė",
+        "family_name": "Vaičekauskaitė",
+        "gender": 2,
+        "birth_date": "2023-10-10T12:00:00.000Z",
+        "death_date": null,
+        "notes": "",
+        "photo_path": "/api/trees/99fd711f-b74c-40a2-8b84-52ebda55c05a/attachments/cf545b59-b65f-4120-a316-52e9dddda679/file"
+    }
+]

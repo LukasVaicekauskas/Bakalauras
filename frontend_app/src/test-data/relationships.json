@@ -1,0 +1,188 @@
+[
+    {
+        "id": "f5aa1105-0c49-4a9e-946f-5afc7a36b600",
+        "source_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "target_person_id": "db3e7856-6793-453a-8566-801823881aa1",
+        "type": 3
+    },
+    {
+        "id": "1797af3c-e86e-417d-9dd6-e4e9b67235e4",
+        "source_person_id": "db3e7856-6793-453a-8566-801823881aa1",
+        "target_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "type": 3
+    },
+    {
+        "id": "2a3590df-bba5-4980-9153-ab9b5cd89a91",
+        "source_person_id": "db3e7856-6793-453a-8566-801823881aa1",
+        "target_person_id": "31aea806-fda2-460f-9e20-662df981a6ab",
+        "type": 1
+    },
+    {
+        "id": "5b277761-5440-4ef7-94ee-b4bdec8c1c32",
+        "source_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "target_person_id": "31aea806-fda2-460f-9e20-662df981a6ab",
+        "type": 2
+    },
+    {
+        "id": "219482eb-5b4f-4087-b8e2-e78ecfa8aa01",
+        "source_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "target_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "type": 0
+    },
+    {
+        "id": "318c4451-6b55-401f-9e48-a85c533a581a",
+        "source_person_id": "ab7ce3d4-d474-4f1e-8204-5bb6b361f3ea",
+        "target_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "type": 0
+    },
+    {
+        "id": "ef3e7af0-348f-4227-9d1d-fae57ee753b0",
+        "source_person_id": "ab7ce3d4-d474-4f1e-8204-5bb6b361f3ea",
+        "target_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "type": 3
+    },
+    {
+        "id": "33735da4-54f6-47c9-852a-c2c96dd9d04d",
+        "source_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "target_person_id": "ab7ce3d4-d474-4f1e-8204-5bb6b361f3ea",
+        "type": 3
+    },
+    {
+        "id": "4a7dae8f-662e-4041-b39b-aa7c91d83c7e",
+        "source_person_id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "target_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "type": 4
+    },
+    {
+        "id": "64f93fc8-a7fa-425f-98e9-ddd3af86ee85",
+        "source_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "target_person_id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "type": 4
+    },
+    {
+        "id": "eb6ff113-014e-4615-b5ac-6a38574b9c31",
+        "source_person_id": "ab7ce3d4-d474-4f1e-8204-5bb6b361f3ea",
+        "target_person_id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "type": 1
+    },
+    {
+        "id": "e4209670-afda-4977-bde7-d77c11f87096",
+        "source_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "target_person_id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "type": 2
+    },
+    {
+        "id": "6ab60ea8-35d3-494c-84fa-d5b60ba7a0e6",
+        "source_person_id": "ab7ce3d4-d474-4f1e-8204-5bb6b361f3ea",
+        "target_person_id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "type": 1
+    },
+    {
+        "id": "d163fc25-5f79-4f98-8fd7-429bae50c55e",
+        "source_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "target_person_id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "type": 2
+    },
+    {
+        "id": "fad4cf57-ec3f-4746-bf58-7300ff446ca5",
+        "source_person_id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "target_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "type": 4
+    },
+    {
+        "id": "891556fd-822c-4335-b574-5963d1b6dd18",
+        "source_person_id": "f3d40174-b029-4bca-9a39-9e03d004a504",
+        "target_person_id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "type": 4
+    },
+    {
+        "id": "32b620f5-7620-4030-b5ad-4cfd409fbdeb",
+        "source_person_id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "target_person_id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "type": 4
+    },
+    {
+        "id": "0b3c86a3-4547-4d1f-9a7a-9617c2c6f5d4",
+        "source_person_id": "ae76c0fe-5bb7-49d3-a97b-66971b340ddf",
+        "target_person_id": "42912376-3ac8-4e66-9208-c7a9ee5e8422",
+        "type": 4
+    },
+    {
+        "id": "50cafd7d-4885-4236-b30e-fbbd00d932d8",
+        "source_person_id": "29b0aaa1-ab52-4545-9be2-dec18b6d87c4",
+        "target_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "type": 0
+    },
+    {
+        "id": "6c335cdd-d792-47ca-9187-740873b0341a",
+        "source_person_id": "c75b5c46-6a65-4220-a125-bf3a8000869b",
+        "target_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "type": 0
+    },
+    {
+        "id": "bdd487e4-1202-41ce-8d76-24f0a81a8720",
+        "source_person_id": "db3e7856-6793-453a-8566-801823881aa1",
+        "target_person_id": "31aea806-fda2-460f-9e20-662df981a6ab",
+        "type": 0
+    },
+    {
+        "id": "aaaa366b-92c8-499c-bddf-0d45398c426e",
+        "source_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "target_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "type": 4
+    },
+    {
+        "id": "4c31d60a-9341-406e-a11b-3f6208f362a3",
+        "source_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "target_person_id": "17128fa0-6819-4e65-b660-5cb4d943e73e",
+        "type": 4
+    },
+    {
+        "id": "d88f4e3e-4156-4f4c-a602-bef259d45f26",
+        "source_person_id": "f1d81696-7f61-47e8-b979-fb99dc9ead14",
+        "target_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "type": 3
+    },
+    {
+        "id": "78000aef-5fce-4641-ae9d-8468e8e90107",
+        "source_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "target_person_id": "f1d81696-7f61-47e8-b979-fb99dc9ead14",
+        "type": 3
+    },
+    {
+        "id": "cc6a783c-e763-4dc5-862e-e1cbc2ecec96",
+        "source_person_id": "f1d81696-7f61-47e8-b979-fb99dc9ead14",
+        "target_person_id": "058592d8-5ac9-4406-b40f-795f239308ee",
+        "type": 1
+    },
+    {
+        "id": "b0055efd-c88b-4cf3-a066-3bc6d1ea53e8",
+        "source_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "target_person_id": "058592d8-5ac9-4406-b40f-795f239308ee",
+        "type": 2
+    },
+    {
+        "id": "8a8ae5ff-4a52-4b07-b17a-2df3542ef684",
+        "source_person_id": "29b0aaa1-ab52-4545-9be2-dec18b6d87c4",
+        "target_person_id": "c75b5c46-6a65-4220-a125-bf3a8000869b",
+        "type": 3
+    },
+    {
+        "id": "d6a79c9a-32c5-41ca-823f-99d3935586b0",
+        "source_person_id": "c75b5c46-6a65-4220-a125-bf3a8000869b",
+        "target_person_id": "29b0aaa1-ab52-4545-9be2-dec18b6d87c4",
+        "type": 3
+    },
+    {
+        "id": "4b9b305b-3daa-4e88-b70f-32d11e7e4949",
+        "source_person_id": "c75b5c46-6a65-4220-a125-bf3a8000869b",
+        "target_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "type": 1
+    },
+    {
+        "id": "d5536e01-57e6-4dc3-acdf-495dd35a1771",
+        "source_person_id": "29b0aaa1-ab52-4545-9be2-dec18b6d87c4",
+        "target_person_id": "3ccfbb62-2467-48de-8281-daa5c40785cf",
+        "type": 2
+    }
+]
